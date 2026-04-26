@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NemuWala</title>
+    <link rel="stylesheet" href="main/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <div class="logo-container">
+                <a class="logo-box" href="#">
+                    <div class="logo">
+                        <img src="/img/logo/logo.png" alt="NemuWala Logo">
+                    </div>
+                    <span class="brand-name">NemuWala</span>
+                </a>
+            </div>
+
+            <nav class="nav-bar">
+                <ul class="nav-inner">
+                    <li><a class="home" href="/index.html">Home</a></li>
+                    <li><a class="shop" href="/shop/shop.html">Shop</a></li>
+                    <li><a class="about" href="/recipes/secipes.html">Recipes</a></li>
+                    <li><a class="recipes" href="/about/about.html">About</a></li>
+                    <li><a class="contact" href="/contact/contat.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="login-signup">
+                <button class="btn-outline"><a href="#">Log in</a></button>
+                <button class="btn-fill"><a href="#">Sign up</a></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-tag">🍋 Fresh from Assam</span>
+                    <h1 class="hero-heading">Where Fresh<br><span class="highlight">Meets Flavour</span></h1>
+                    <p class="hero-sub">Pure Kaji Nemu — handpicked from the farms of Assam, delivered fresh to your door.</p>
+                    <div class="hero-btns">
+                        <button class="btn-hero-primary"><a href="/shop/shop.html">Shop Now</a></button>
+                        <button class="btn-hero-secondary"><a href="/recipes/secipes.html">Explore Recipes</a><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-video-wrap">
+                        <video muted  src="video/white screen video.mp4"controls controlsList="nodownload" muted width="500"></video>
+                        <div class="floating-card card1">
+                            <span class="card-icon">🌿</span>
+                            <span>100% Natural</span>
+                        </div>
+                        <div class="floating-card card2">
+                            <span class="card-icon">🚚</span>
+                            <span>Fast Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER CAROUSEL -->
+        <section class="banner">
+            <div class="section-label">Featured</div>
+            <div class="hero-banner">
+                <button class="carousel-arrow left" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide"><img src="img/banner/banner1.png" alt="Banner 1"></div>
+                    <div class="carousel-slide"><img src="img/banner/baner1.png" alt="Banner 2"></div>
+                    <div class="carousel-slide"><img src="img/banner/baner1.png" alt="Banner 3"></div>
+                </div>
+                <button class="carousel-arrow right" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- FEATURE STRIP -->
+        <section class="feature-strip">
+            <div class="feature-item">
+                <i class="fa-solid fa-leaf"></i>
+                <div>
+                    <strong>Farm Fresh</strong>
+                    <p>Picked at peak freshness</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <strong>Fast Delivery</strong>
+                    <p>Delivered From Assam</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-star"></i>
+                <div>
+                    <strong>Premium Quality</strong>
+                    <p>Handpicked, sorted by hand</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-heart"></i>
+                <div>
+                    <strong>100% Natural</strong>
+                    <p>No preservatives, no chemicals</p>
+                </div>
+            </div>
+        </section>
+        <!-- FEATURE SECTION -->
+        <div class="feture-section">
+            <div class="feature-card">
+                <div class="row">
+                    <div class="card">
+                        <img src="img/banner/banner1.png">
+                    </div>
+                    <div class="card">
+                        <img src="img/banner/banner1.png">
+                    </div>
+                </div>
+                <div class="row reverse">
+                    <div class="card">
+                        <img src="img/banner/banner1.png">
+                    </div>
+                    <div class="card">
+                        <img src="img/banner/banner1.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- REACH US -->
+        <div class="reachus">
+            <div class="reach-box">
+                <form action=".php">
+                    <h2>Connect with Us If you have any Question's</h2>
+                    <div class="email-box">
+                    <input type="email" id="email" placeholder="Write an emali to us">
+                    <button id="button">Submit</button>
+                </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <!--FOOTER PART-->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-box1">
+                    <h2>NemuWala</h2>
+                    <p>Fresh Nemu handpick from the farm's of Assam</p>
+                </div>
+                <div class="footer-box2">
+                    <h3>Social Media</h3>
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="contact-footer">
+                    <p>Contact Us +91 0000000000</p>
+                    <p>Email Us nemuwala@gmail.com</p>
+                </div>
+            </div>
+            <span>
+                <p>© 2026 YourBrand | All Rights Reserved</p>
+            </span>
+        </div>
+    </footer>
+
+    <script src="main/script.js"></script>
+</body>
+</html>

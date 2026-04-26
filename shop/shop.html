@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop — NemuWala</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Razorpay SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <div class="logo-container">
+                <a class="logo-box" href="/index.html">
+                    <div class="logo">
+                        <img src="/img/logo/logo.png" alt="NemuWala Logo">
+                    </div>
+                    <span class="brand-name">NemuWala</span>
+                </a>
+            </div>
+            <nav class="nav-bar">
+                <ul class="nav-inner">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/shop/shop.html" class="active">Shop</a></li>
+                    <li><a href="/recipes/secipes.html">Recipes</a></li>
+                    <li><a href="/about/about.html">About</a></li>
+                    <li><a href="/contact/contat.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="login-signup">
+                <button class="btn-outline"><a href="#">Log in</a></button>
+                <button class="btn-fill"><a href="#">Sign up</a></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SHOP HERO -->
+    <section class="shop-hero">
+        <div class="shop-hero-content">
+            <span class="page-tag">🛒 Fresh Picks</span>
+            <h1>Our <span class="highlight">Products</span></h1>
+            <p>Handpicked Kaji Nemu from the farms of Assam — delivered fresh to you.</p>
+        </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <div class="filter-inner">
+            <button class="filter-btn active" data-filter="all">All Products</button>
+            <button class="filter-btn" data-filter="fresh">Fresh Nemu</button>
+            <button class="filter-btn" data-filter="juice">Juice & Extracts</button>
+            <button class="filter-btn" data-filter="bundle">Bundles</button>
+        </div>
+        <div class="sort-box">
+            <label>Sort by:</label>
+            <select>
+                <option>Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <main class="shop-main">
+        <div class="products-grid">
+
+            <div class="product-card" data-category="fresh">
+                <div class="product-badge">Best Seller</div>
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Kaji Nemu 100g">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Kaji Nemu — 100g" data-price="100">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag">Fresh</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                    <h3>Kaji Nemu — 100g</h3>
+                    <p class="product-desc">Handpicked aromatic lemons, bursting with flavour.</p>
+                    <div class="product-footer">
+                        <span class="price">₹100</span>
+                        <button class="buy-btn" data-name="Kaji Nemu — 100g" data-price="100">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="fresh">
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Kaji Nemu 250g">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Kaji Nemu — 250g" data-price="230">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag">Fresh</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                    <h3>Kaji Nemu — 250g</h3>
+                    <p class="product-desc">Great for daily cooking, drinks & pickling.</p>
+                    <div class="product-footer">
+                        <span class="price">₹230</span>
+                        <button class="buy-btn" data-name="Kaji Nemu — 250g" data-price="230">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="fresh">
+                <div class="product-badge new">New</div>
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Kaji Nemu 500g">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Kaji Nemu — 500g" data-price="420">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag">Fresh</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.7</span>
+                        </div>
+                    </div>
+                    <h3>Kaji Nemu — 500g</h3>
+                    <p class="product-desc">Family pack, stays fresh for up to 2 weeks.</p>
+                    <div class="product-footer">
+                        <span class="price">₹420</span>
+                        <button class="buy-btn" data-name="Kaji Nemu — 500g" data-price="420">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="juice">
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Nemu Juice Extract">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Nemu Juice Extract — 200ml" data-price="180">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag juice-tag">Juice</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.6</span>
+                        </div>
+                    </div>
+                    <h3>Nemu Juice Extract — 200ml</h3>
+                    <p class="product-desc">Cold-pressed, no preservatives, ready to use.</p>
+                    <div class="product-footer">
+                        <span class="price">₹180</span>
+                        <button class="buy-btn" data-name="Nemu Juice Extract — 200ml" data-price="180">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="bundle">
+                <div class="product-badge bundle">Bundle</div>
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Starter Bundle">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Starter Bundle" data-price="250">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag bundle-tag">Bundle</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                    <h3>Starter Bundle</h3>
+                    <p class="product-desc">100g fresh + 200ml juice. Best value combo.</p>
+                    <div class="product-footer">
+                        <span class="price">₹250 <del class="og-price">₹280</del></span>
+                        <button class="buy-btn" data-name="Starter Bundle" data-price="250">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="bundle">
+                <div class="product-img-wrap">
+                    <img src="/img/produt/keji nemu.avif" alt="Family Bundle">
+                    <div class="product-overlay">
+                        <button class="quick-add" data-name="Family Bundle — 1kg" data-price="780">+ Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="product-tag bundle-tag">Bundle</span>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                    <h3>Family Bundle — 1kg</h3>
+                    <p class="product-desc">A full month's supply for the whole family.</p>
+                    <div class="product-footer">
+                        <span class="price">₹780 <del class="og-price">₹900</del></span>
+                        <button class="buy-btn" data-name="Family Bundle — 1kg" data-price="780">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ══════════════════════════════════════
+         CHECKOUT MODAL
+    ══════════════════════════════════════ -->
+    <div class="checkout-overlay" id="checkout-overlay">
+        <div class="checkout-modal" id="checkout-modal">
+
+            <!-- Close Button -->
+            <button class="checkout-close" id="checkout-close" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Modal Left — Order Summary -->
+            <div class="checkout-left">
+                <div class="checkout-brand">
+                    <span class="co-logo">🍋</span>
+                    <span>NemuWala</span>
+                </div>
+                <div class="order-summary-box">
+                    <p class="summary-label">You're ordering</p>
+                    <h2 class="summary-product" id="summary-product-name">Kaji Nemu — 100g</h2>
+                    <div class="summary-price-row">
+                        <span>Product</span>
+                        <span id="summary-product-price">₹100</span>
+                    </div>
+                    <div class="summary-price-row">
+                        <span>Delivery</span>
+                        <span class="free-tag">FREE</span>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-price-row total-row">
+                        <span>Total</span>
+                        <span id="summary-total">₹100</span>
+                    </div>
+                </div>
+                <div class="checkout-trust">
+                    <div class="trust-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Secure Payment</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fa-solid fa-truck"></i>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>Farm Fresh</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Right — Delivery Form -->
+            <div class="checkout-right">
+                <div class="checkout-steps">
+                    <div class="step active" id="step-indicator-1">
+                        <span class="step-num">1</span>
+                        <span class="step-label">Delivery Details</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" id="step-indicator-2">
+                        <span class="step-num">2</span>
+                        <span class="step-label">Payment</span>
+                    </div>
+                </div>
+
+                <form id="checkout-form" novalidate>
+                    <h3 class="form-section-title">Personal Information</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-name">Full Name *</label>
+                            <input type="text" id="c-name" placeholder="Rahul Sharma" required>
+                            <span class="field-error" id="err-name"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-phone">Phone Number *</label>
+                            <input type="tel" id="c-phone" placeholder="+91 98765 43210" required maxlength="10">
+                            <span class="field-error" id="err-phone"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="c-email">Email Address</label>
+                        <input type="email" id="c-email" placeholder="rahul@example.com">
+                    </div>
+
+                    <h3 class="form-section-title" style="margin-top: 24px;">Delivery Address</h3>
+
+                    <div class="form-group full">
+                        <label for="c-address">Street Address *</label>
+                        <input type="text" id="c-address" placeholder="House No, Street, Locality" required>
+                        <span class="field-error" id="err-address"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-city">City *</label>
+                            <input type="text" id="c-city" placeholder="Jorhat" required>
+                            <span class="field-error" id="err-city"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-pincode">Pincode *</label>
+                            <input type="text" id="c-pincode" placeholder="785001" required maxlength="6">
+                            <span class="field-error" id="err-pincode"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="c-state">State *</label>
+                        <select id="c-state" required>
+                            <option value="">Select State</option>
+                            <option value="Assam" selected>Assam</option>
+                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                            <option value="Manipur">Manipur</option>
+                            <option value="Meghalaya">Meghalaya</option>
+                            <option value="Mizoram">Mizoram</option>
+                            <option value="Nagaland">Nagaland</option>
+                            <option value="Sikkim">Sikkim</option>
+                            <option value="Tripura">Tripura</option>
+                            <option value="West Bengal">West Bengal</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Jharkhand">Jharkhand</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="Chhattisgarh">Chhattisgarh</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                            <option value="Uttarakhand">Uttarakhand</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <span class="field-error" id="err-state"></span>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="c-notes">Delivery Notes <span class="optional-tag">(optional)</span></label>
+                        <textarea id="c-notes" placeholder="Any special instructions for delivery..."></textarea>
+                    </div>
+
+                    <button type="submit" class="pay-btn" id="pay-btn">
+                        <i class="fa-solid fa-lock"></i>
+                        Proceed to Pay — <span id="pay-btn-amount">₹100</span>
+                    </button>
+
+                    <p class="razorpay-note">
+                        <img src="https://razorpay.com/favicon.ico" alt="Razorpay" width="14" style="border-radius:2px; vertical-align:middle;">
+                        Secured by Razorpay · UPI, Cards, Net Banking accepted
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUCCESS MODAL -->
+    <div class="success-overlay" id="success-overlay">
+        <div class="success-modal">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Order Placed! 🎉</h2>
+            <p>Thank you for ordering from NemuWala. Your fresh Nemu is on its way!</p>
+            <div class="success-payment-id">
+                Payment ID: <span id="success-payment-id">—</span>
+            </div>
+            <p class="whatsapp-note">
+                <i class="fa-brands fa-whatsapp"></i>
+                We've sent your order details to our WhatsApp — we'll confirm shortly.
+            </p>
+            <button class="success-close-btn" id="success-close-btn">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-box1">
+                    <h2>NemuWala</h2>
+                    <p>Fresh Nemu handpicked from the farms of Assam</p>
+                </div>
+                <div class="footer-box2">
+                    <h3>Social Media</h3>
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="contact-footer">
+                    <p>Contact Us +91 0000000000</p>
+                    <p>Email Us nemuwala@gmail.com</p>
+                </div>
+            </div>
+            <span><p>© 2026 NemuWala | All Rights Reserved</p></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

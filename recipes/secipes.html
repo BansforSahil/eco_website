@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes — NemuWala</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <div class="logo-container">
+                <a class="logo-box" href="/index.html">
+                    <div class="logo">
+                        <img src="/img/logo/logo.png" alt="NemuWala Logo">
+                    </div>
+                    <span class="brand-name">NemuWala</span>
+                </a>
+            </div>
+            <nav class="nav-bar">
+                <ul class="nav-inner">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/shop/shop.html">Shop</a></li>
+                    <li><a href="/recipes/secipes.html" class="active">Recipes</a></li>
+                    <li><a href="/about/about.html">About</a></li>
+                    <li><a href="/contact/contat.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="login-signup">
+                <button class="btn-outline"><a href="#">Log in</a></button>
+                <button class="btn-fill"><a href="#">Sign up</a></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="recipes-hero">
+        <div class="hero-inner">
+            <span class="page-tag">🍋 Kaji Nemu Kitchen</span>
+            <h1>Recipes with <span class="highlight">Real Flavour</span></h1>
+            <p>From tangy drinks to traditional Assamese dishes — discover how Kaji Nemu transforms every meal.</p>
+        </div>
+        <div class="hero-tags">
+            <span>🥤 Drinks</span>
+            <span>🍛 Curries</span>
+            <span>🥒 Pickles</span>
+            <span>🍰 Desserts</span>
+            <span>🥗 Salads</span>
+        </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <div class="filter-inner">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="drinks">Drinks</button>
+            <button class="filter-btn" data-filter="curries">Curries</button>
+            <button class="filter-btn" data-filter="pickles">Pickles</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+            <button class="filter-btn" data-filter="salads">Salads</button>
+        </div>
+        <div class="recipe-count" id="recipeCount">6 Recipes</div>
+    </div>
+
+    <!-- RECIPES GRID -->
+    <main class="recipes-main">
+        <div class="recipes-grid" id="recipesGrid">
+
+            <article class="recipe-card" data-category="drinks">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Kaji Nemu Sharbat">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 5 min</div>
+                    <div class="recipe-cat-tag">Drinks</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty easy">Easy</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                    </div>
+                    <h3>Kaji Nemu Sharbat</h3>
+                    <p>A refreshing summer drink with fresh Kaji Nemu juice, rock salt, and chilled water. Ready in minutes.</p>
+                    <button class="view-recipe-btn" data-recipe="sharbat">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card" data-category="pickles">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Nemu Achar">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 30 min</div>
+                    <div class="recipe-cat-tag">Pickles</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty medium">Medium</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                    </div>
+                    <h3>Nemu Achar (Lemon Pickle)</h3>
+                    <p>Classic Assamese lemon pickle with mustard oil, turmeric, and dried red chillies. Lasts for months.</p>
+                    <button class="view-recipe-btn" data-recipe="achar">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card" data-category="curries">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Nemu Dal">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 25 min</div>
+                    <div class="recipe-cat-tag">Curries</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty easy">Easy</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.7</div>
+                    </div>
+                    <h3>Nemu Dal</h3>
+                    <p>Assam's iconic dal finished with a generous squeeze of Kaji Nemu — simple, comforting, and unforgettable.</p>
+                    <button class="view-recipe-btn" data-recipe="dal">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card" data-category="drinks">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Nemu Cha">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 10 min</div>
+                    <div class="recipe-cat-tag">Drinks</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty easy">Easy</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                    </div>
+                    <h3>Nemu Cha (Lemon Tea)</h3>
+                    <p>Assam tea with a squeeze of fresh Kaji Nemu and ginger. The perfect morning or evening drink.</p>
+                    <button class="view-recipe-btn" data-recipe="cha">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card" data-category="salads">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Khorisa Salad">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 15 min</div>
+                    <div class="recipe-cat-tag">Salads</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty easy">Easy</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                    </div>
+                    <h3>Khorisa & Nemu Salad</h3>
+                    <p>Fermented bamboo shoot salad dressed with Kaji Nemu juice, green chillies, and mustard oil.</p>
+                    <button class="view-recipe-btn" data-recipe="salad">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card" data-category="desserts">
+                <div class="recipe-img-wrap">
+                    <img src="/img/banner/banner1.png" alt="Nemu Payox">
+                    <div class="recipe-time"><i class="fa-regular fa-clock"></i> 40 min</div>
+                    <div class="recipe-cat-tag">Desserts</div>
+                </div>
+                <div class="recipe-body">
+                    <div class="recipe-meta">
+                        <span class="difficulty medium">Medium</span>
+                        <div class="recipe-rating"><i class="fa-solid fa-star"></i> 4.5</div>
+                    </div>
+                    <h3>Nemu Payox (Lemon Kheer)</h3>
+                    <p>A twist on the classic Assamese rice pudding, brightened with Kaji Nemu zest and cardamom.</p>
+                    <button class="view-recipe-btn" data-recipe="payox">
+                        View Recipe <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- RECIPE MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="recipeModal">
+            <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" id="modalContent">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA STRIP -->
+    <section class="recipes-cta">
+        <div class="recipes-cta-inner">
+            <span>🍋</span>
+            <div>
+                <h2>Need fresh Kaji Nemu for these recipes?</h2>
+                <p>Order handpicked lemons from Assam and get them delivered to your door.</p>
+            </div>
+            <a href="/shop/shop.html" class="cta-btn">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-box1">
+                    <h2>NemuWala</h2>
+                    <p>Fresh Nemu handpicked from the farms of Assam</p>
+                </div>
+                <div class="footer-box2">
+                    <h3>Social Media</h3>
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="contact-footer">
+                    <p>Contact Us +91 0000000000</p>
+                    <p>Email Us nemuwala@gmail.com</p>
+                </div>
+            </div>
+            <span><p>© 2026 NemuWala | All Rights Reserved</p></span>
+        </div>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>
